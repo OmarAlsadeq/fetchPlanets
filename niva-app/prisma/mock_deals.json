@@ -1,0 +1,272 @@
+[
+  {
+    "id": "10f0b452-7163-46a6-b37c-f0ad9637ffcc",
+    "dispensaryId": "a2e49b2f-1cf5-4ac8-ae1c-9b9f71d76a96",
+    "title": "Focused methodical paradigm!",
+    "type": "flash",
+    "discount": 11,
+    "appliesTo": "flower",
+    "expiresAt": "2025-08-10"
+  },
+  {
+    "id": "740561e5-8780-424b-af1f-59e905fe2f24",
+    "dispensaryId": "a2e49b2f-1cf5-4ac8-ae1c-9b9f71d76a96",
+    "title": "Focused 24/7 parallelism!",
+    "type": "flash",
+    "discount": 14,
+    "appliesTo": "edibles",
+    "expiresAt": "2025-08-13"
+  },
+  {
+    "id": "461ab5df-3b9e-4863-9bd1-ca4603e3bdd1",
+    "dispensaryId": "a2e49b2f-1cf5-4ac8-ae1c-9b9f71d76a96",
+    "title": "Right-sized mission-critical workforce!",
+    "type": "percentage",
+    "discount": 16,
+    "appliesTo": "vapes",
+    "expiresAt": "2025-08-04"
+  },
+  {
+    "id": "3ebd5958-5e23-4d7c-883d-a68b264a0e09",
+    "dispensaryId": "71ab68bc-be15-42ce-95e2-feb0c13a8c05",
+    "title": "Ergonomic incremental frame!",
+    "type": "percentage",
+    "discount": 24,
+    "appliesTo": "first-time",
+    "expiresAt": "2025-08-01"
+  },
+  {
+    "id": "1bd9ea07-6783-4a77-a899-566011e231ad",
+    "dispensaryId": "71ab68bc-be15-42ce-95e2-feb0c13a8c05",
+    "title": "Digitized 5thgeneration policy!",
+    "type": "flash",
+    "discount": 28,
+    "appliesTo": "first-time",
+    "expiresAt": "2025-08-13"
+  },
+  {
+    "id": "fab88f5b-ddea-44c1-b70b-d086bce2b8e3",
+    "dispensaryId": "71ab68bc-be15-42ce-95e2-feb0c13a8c05",
+    "title": "Re-contextualized radical moratorium!",
+    "type": "flash",
+    "discount": 48,
+    "appliesTo": "vapes",
+    "expiresAt": "2025-08-09"
+  },
+  {
+    "id": "2b996845-9e85-48c9-8f18-f6bf951c0db7",
+    "dispensaryId": "ecd589c4-e33d-4d18-ad18-ff18fc9475d6",
+    "title": "Business-focused explicit function!",
+    "type": "percentage",
+    "discount": 21,
+    "appliesTo": "edibles",
+    "expiresAt": "2025-08-05"
+  },
+  {
+    "id": "ae877920-bf4a-43b1-a419-54a787cdd035",
+    "dispensaryId": "ecd589c4-e33d-4d18-ad18-ff18fc9475d6",
+    "title": "Organic optimal implementation!",
+    "type": "percentage",
+    "discount": 33,
+    "appliesTo": "all",
+    "expiresAt": "2025-08-01"
+  },
+  {
+    "id": "ac8a64bf-e525-4018-beb6-07a819166162",
+    "dispensaryId": "ecd589c4-e33d-4d18-ad18-ff18fc9475d6",
+    "title": "Exclusive zero administration solution!",
+    "type": "percentage",
+    "discount": 50,
+    "appliesTo": "vapes",
+    "expiresAt": "2025-07-24"
+  },
+  {
+    "id": "eac4e608-ac17-43b3-a548-54f83655520a",
+    "dispensaryId": "e24a3aae-c813-4b89-a40f-43a170e2abe7",
+    "title": "Sharable system-worthy utilization!",
+    "type": "bogo",
+    "discount": 45,
+    "appliesTo": "all",
+    "expiresAt": "2025-08-07"
+  },
+  {
+    "id": "9e21fb4d-a66b-448b-90bd-93248b1f4992",
+    "dispensaryId": "e24a3aae-c813-4b89-a40f-43a170e2abe7",
+    "title": "Up-sized mobile support!",
+    "type": "flash",
+    "discount": 31,
+    "appliesTo": "flower",
+    "expiresAt": "2025-08-07"
+  },
+  {
+    "id": "17e1d176-e720-4f05-a378-abb55790bbf5",
+    "dispensaryId": "e24a3aae-c813-4b89-a40f-43a170e2abe7",
+    "title": "Fundamental 24/7 groupware!",
+    "type": "percentage",
+    "discount": 28,
+    "appliesTo": "flower",
+    "expiresAt": "2025-08-10"
+  },
+  {
+    "id": "e8546e45-fa1b-4cb2-94bd-770ab550bb5a",
+    "dispensaryId": "c1a7ef41-b3e6-485e-beea-31b91b3c8c21",
+    "title": "Advanced static moderator!",
+    "type": "percentage",
+    "discount": 21,
+    "appliesTo": "flower",
+    "expiresAt": "2025-08-12"
+  },
+  {
+    "id": "5732286c-b5e2-40db-9a39-5c29a769ef21",
+    "dispensaryId": "c1a7ef41-b3e6-485e-beea-31b91b3c8c21",
+    "title": "Mandatory zero tolerance solution!",
+    "type": "bogo",
+    "discount": 12,
+    "appliesTo": "all",
+    "expiresAt": "2025-08-12"
+  },
+  {
+    "id": "ed662694-f273-4268-bf6b-c916995deb6e",
+    "dispensaryId": "c1a7ef41-b3e6-485e-beea-31b91b3c8c21",
+    "title": "Synergized multimedia knowledgebase!",
+    "type": "bogo",
+    "discount": 48,
+    "appliesTo": "flower",
+    "expiresAt": "2025-08-07"
+  },
+  {
+    "id": "fde654fa-2ad4-4efb-9403-3c79dc429b86",
+    "dispensaryId": "3ff50d99-1913-4d94-82e9-0500d2adfa43",
+    "title": "Centralized fresh-thinking framework!",
+    "type": "flash",
+    "discount": 42,
+    "appliesTo": "edibles",
+    "expiresAt": "2025-08-02"
+  },
+  {
+    "id": "23a92991-498a-465e-acc1-ef986ac2b6f0",
+    "dispensaryId": "3ff50d99-1913-4d94-82e9-0500d2adfa43",
+    "title": "Future-proofed disintermediate neural-net!",
+    "type": "bogo",
+    "discount": 46,
+    "appliesTo": "flower",
+    "expiresAt": "2025-08-05"
+  },
+  {
+    "id": "7f89c9c4-b24b-47cb-933c-6d1c2516636e",
+    "dispensaryId": "3ff50d99-1913-4d94-82e9-0500d2adfa43",
+    "title": "Intuitive logistical archive!",
+    "type": "bogo",
+    "discount": 16,
+    "appliesTo": "vapes",
+    "expiresAt": "2025-08-07"
+  },
+  {
+    "id": "0ff2d9f0-f75c-4467-a08f-2476e932f19b",
+    "dispensaryId": "9c6d3552-feee-4ca2-bfc9-8c84ef91f6af",
+    "title": "Grass-roots multi-tasking superstructure!",
+    "type": "flash",
+    "discount": 37,
+    "appliesTo": "edibles",
+    "expiresAt": "2025-07-30"
+  },
+  {
+    "id": "335283b7-bdf2-4a38-a289-9d9025e94bec",
+    "dispensaryId": "9c6d3552-feee-4ca2-bfc9-8c84ef91f6af",
+    "title": "Quality-focused maximized array!",
+    "type": "flash",
+    "discount": 28,
+    "appliesTo": "flower",
+    "expiresAt": "2025-08-10"
+  },
+  {
+    "id": "15fa9dc7-9d9c-4fb9-a3ce-1a5319943a98",
+    "dispensaryId": "9c6d3552-feee-4ca2-bfc9-8c84ef91f6af",
+    "title": "Managed disintermediate migration!",
+    "type": "bogo",
+    "discount": 34,
+    "appliesTo": "edibles",
+    "expiresAt": "2025-08-14"
+  },
+  {
+    "id": "7b187c68-1057-4c55-ab22-2e459a4a4007",
+    "dispensaryId": "77357247-e9b0-451a-ad5f-abb417a229d1",
+    "title": "Versatile empowering knowledgebase!",
+    "type": "loyalty",
+    "discount": 12,
+    "appliesTo": "all",
+    "expiresAt": "2025-08-08"
+  },
+  {
+    "id": "05628291-96d3-4bfa-84e8-bcad34a95cca",
+    "dispensaryId": "77357247-e9b0-451a-ad5f-abb417a229d1",
+    "title": "Inverse solution-oriented process improvement!",
+    "type": "percentage",
+    "discount": 29,
+    "appliesTo": "edibles",
+    "expiresAt": "2025-07-26"
+  },
+  {
+    "id": "e522cf30-0ac7-4a83-b43d-a802dc2e954b",
+    "dispensaryId": "77357247-e9b0-451a-ad5f-abb417a229d1",
+    "title": "Adaptive intangible throughput!",
+    "type": "flash",
+    "discount": 31,
+    "appliesTo": "edibles",
+    "expiresAt": "2025-08-07"
+  },
+  {
+    "id": "1e967b06-5e0e-4074-879f-9c4133a68e2e",
+    "dispensaryId": "fba559ea-20b1-411c-a258-5f60f2ab93db",
+    "title": "Horizontal holistic neural-net!",
+    "type": "bogo",
+    "discount": 10,
+    "appliesTo": "all",
+    "expiresAt": "2025-07-30"
+  },
+  {
+    "id": "9dbc1b95-ff30-4803-816c-23bff557a8b3",
+    "dispensaryId": "fba559ea-20b1-411c-a258-5f60f2ab93db",
+    "title": "Persistent zero administration portal!",
+    "type": "flash",
+    "discount": 36,
+    "appliesTo": "vapes",
+    "expiresAt": "2025-08-11"
+  },
+  {
+    "id": "7a28a2b5-c30e-4074-a40a-a1baa09a0b41",
+    "dispensaryId": "fba559ea-20b1-411c-a258-5f60f2ab93db",
+    "title": "Progressive global capability!",
+    "type": "loyalty",
+    "discount": 23,
+    "appliesTo": "flower",
+    "expiresAt": "2025-08-06"
+  },
+  {
+    "id": "a5b207af-80e7-42af-919c-1d11b0372e90",
+    "dispensaryId": "259808f8-ee9b-4ba0-a0df-a8f45ba19864",
+    "title": "Fully-configurable executive parallelism!",
+    "type": "percentage",
+    "discount": 32,
+    "appliesTo": "flower",
+    "expiresAt": "2025-07-27"
+  },
+  {
+    "id": "72d55692-62d5-46e3-816b-0c1987bc61cf",
+    "dispensaryId": "259808f8-ee9b-4ba0-a0df-a8f45ba19864",
+    "title": "Ergonomic human-resource framework!",
+    "type": "bogo",
+    "discount": 20,
+    "appliesTo": "vapes",
+    "expiresAt": "2025-07-26"
+  },
+  {
+    "id": "833187c8-b954-41ec-b152-5799fbd4ab90",
+    "dispensaryId": "259808f8-ee9b-4ba0-a0df-a8f45ba19864",
+    "title": "Cloned attitude-oriented benchmark!",
+    "type": "loyalty",
+    "discount": 24,
+    "appliesTo": "first-time",
+    "expiresAt": "2025-07-28"
+  }
+]
